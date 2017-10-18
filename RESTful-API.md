@@ -6,7 +6,7 @@ The API is a RESTful one. Request and response data are all in JSON format.
 ## Door Server
 | URL | Description | Input | Output |
 | --- | --- | --- | --- |
-| `POST /can_access_door` | The endpoint to check if a user can access a specific door | `matricNum, otp, doorId` | `canAccess` |
+| `POST /can_access_door` | The endpoint to check if a user can access a specific door | `door_id, IVLE_id, otp` | `result` |
 
 ## Android client
 | URL | Description | Input | Output |
