@@ -13,7 +13,7 @@ The API is a RESTful one. Request and response data are all in JSON format.
 | --- | --- | --- | --- | --- |
 | `POST /register_user` | The endpoint that the Android app should call after the user has successfully logged in. This endpoint will verify the user's indentity, register the user in the system, and return a secret_key | `IVLE_auth, IVLE_id` | `secret_key` | `200`: successful, `401`: invalid identity, `403`: user is already registered |
 
-## Extra fields in response
+## Extra fields in responses
 ### Good response
 HTTP Code: 200 (refer to each endpoint's specification for a detailed description)
 The JSON response contains whatever is supposed to be returned by the endpoint. In addition, a `"success": true` field is  included in the response.
